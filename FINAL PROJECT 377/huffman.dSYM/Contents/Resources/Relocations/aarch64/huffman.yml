@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/jaylette/CSCI377/FINAL PROJECT 377/huffman'
+relocations:     []
+...
